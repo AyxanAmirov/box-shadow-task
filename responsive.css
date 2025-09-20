@@ -1,0 +1,24 @@
+@media screen and (max-width:1286px) {
+
+    .kod,
+    .kind,
+    .pixels,
+    .code {
+        font-size: 12px;
+        line-height: 19px;
+    }
+
+    @media screen and (max-width:1215px) {
+        .size{
+            flex-direction: column;
+            justify-content: center;
+        }
+    }
+}
+
+@media screen and (max-width:1186px) {
+    #box {
+        width: 240px;
+        height: 240px;
+    }
+}

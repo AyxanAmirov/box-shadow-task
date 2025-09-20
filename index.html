@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <!-- font -->
+  <link href="https://fonts.googleapis.com/css2?family=Sixtyfour&display=swap" rel="stylesheet" />
+  <!-- font end -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Make Box</title>
+  <!-- css links -->
+  <link rel="stylesheet" href="./reset.css">
+  <link rel="stylesheet" href="./layout.css">
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./responsive.css">
+  <!-- css links end -->
+  <!-- icone -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <!-- icone end -->
+</head>
+
+<body>
+  <div class="mainBody">
+    <div class="col-lg-2 h-full gradient">
+      <form action="" class="forms h-100 custom-p-1">
+        <div class="size">
+          <p class="kind">horizontal position</p>
+          <div class="flex">
+            <input type="text" name="" id="horizontal" class="texts" value="0" readonly />
+            <p class="pixels">px</p>
+          </div>
+        </div>
+        <input type="range" name="" id="horizontalRange" min="-200" max="200" step="1" value="0" class="slider" />
+        <div class="size">
+          <p class="kind">vertical position</p>
+          <div class="flex">
+            <input type="text" name="" id="vertical" class="texts" value="0" readonly />
+            <p class="pixels">px</p>
+          </div>
+        </div>
+        <input type="range" name="" id="verticalRange" min="-200" max="200" step="1" value="0" class="slider" />
+        <div class="size">
+          <p class="kind">blur</p>
+          <div class="flex">
+            <input type="text" name="" id="blur" class="texts" value="0" readonly />
+            <p class="pixels">px</p>
+          </div>
+        </div>
+        <input type="range" name="" id="blurRange" min="0" max="200" step="1" value="0" class="slider" />
+        <div class="size">
+          <p class="kind">spread</p>
+          <div class="flex">
+            <input type="text" name="" id="spread" class="texts" value="0" readonly />
+            <p class="pixels">px</p>
+          </div>
+        </div>
+        <input type="range" name="" id="spreadRange" min="-200" max="200" step="1" value="0" class="slider" />
+      </form>
+    </div>
+    <div class="col-lg-8 justify-items-center">
+      <div id="box"></div>
+    </div>
+    <div class="col-lg-2 h-full gradient">
+      <div class="h-100 custom-p-1">
+        <form action="" class="forms  ">
+          <div class="body-right">
+            <div class="size-right">
+              <p class="kind">border radius</p>
+              <div class="flex">
+                <input type="text" name="" id="border" class="texts" value="0" readonly />
+                <p class="pixels">%</p>
+              </div>
+            </div>
+            <input type="range" name="" id="borderRange" min="0" max="50" step="1" value="0" class="slider" />
+          </div>
+          <div class="colors-shadow">
+            <p class="kind">Shadow color</p>
+            <input type="color" name="" id="colorRange" />
+          </div>
+          <div class="colors-shadow">
+            <p class="kind">Box color</p>
+            <input type="color" name="" id="colorRangeBox" />
+            <span class="pixels" id="back">#000</span>
+          </div>
+        </form>
+        <div class="flex">
+          <p class="code">Css Kodunuz</p>
+          <i class="fa-solid fa-arrow-down icone"></i>
+        </div>
+        <p class="kod" id="kodFirst">box-shadow:0px 0px 0px 0px #000000</p>
+        <div class="flex">
+          <p class="code">Css Kodunuz</p>
+          <i class="fa-solid fa-arrow-down icone"></i>
+        </div>
+        <p class="kod border">border-radius:0%</p>
+      </div>
+    </div>
+  </div>
+
+
+
+
+  <!-- response -->
+  <div class="responseBody">
+    <div class="box-body">
+      <div id="boxRes"></div>
+    </div>
+    <form action="" class="forms">
+      <div class="body-right">
+        <div class="size-right">
+          <p class="kind">border radius</p>
+          <div class="flex">
+            <input type="text" name="" id="borderRes" class="texts" value="0" readonly />
+            <p class="pixels">%</p>
+          </div>
+        </div>
+        <input type="range" name="" id="borderRangeRes" min="0" max="50" step="1" value="0" class="slider" />
+      </div>
+      <div class="colors-shadow">
+        <p class="kind">Shadow color</p>
+        <input type="color" name="" id="colorRangeRes" />
+      </div>
+      <div class="colors-shadow">
+        <p class="kind">Box color</p>
+        <input type="color" name="" id="colorRangeBoxRes" />
+        <span class="pixels" id="backRes">#000</span>
+        <div class="right">
+          <div class="size">
+            <p class="kind">horizontal position</p>
+            <div class="flex">
+              <input type="text" name="" id="horizontalRes" class="texts" value="0" readonly />
+              <p class="pixels">px</p>
+            </div>
+          </div>
+          <input type="range" name="" id="horizontalRangeRes" min="-200" max="200" step="1" value="0" class="slider" />
+          <div class="size">
+            <p class="kind">vertical position</p>
+            <div class="flex">
+              <input type="text" name="" id="verticalRes" class="texts" value="0" readonly />
+              <p class="pixels">px</p>
+            </div>
+          </div>
+          <input type="range" name="" id="verticalRangeRes" min="-200" max="200" step="1" value="0" class="slider" />
+          <div class="size">
+            <p class="kind">blur</p>
+            <div class="flex">
+              <input type="text" name="" id="blurRes" class="texts" value="0" readonly />
+              <p class="pixels">px</p>
+            </div>
+          </div>
+          <input type="range" name="" id="blurRangeRes" min="0" max="200" step="1" value="0" class="slider" />
+          <div class="size">
+            <p class="kind">spread</p>
+            <div class="flex">
+              <input type="text" name="" id="spreadRes" class="texts" value="0" readonly />
+              <p class="pixels">px</p>
+            </div>
+          </div>
+          <input type="range" name="" id="spreadRangeRes" min="-200" max="200" step="1" value="0" class="slider" />
+        </div>
+      </div>
+      <div class="flex">
+        <p class="code">Css Kodunuz</p>
+        <i class="fa-solid fa-arrow-down icone"></i>
+      </div>
+      <p class="kod" id="kodRes">box-shadow:0px 0px 0px 0px #000000</p>
+      <div class="flex">
+        <p class="code">Css Kodunuz</p>
+        <i class="fa-solid fa-arrow-down icone"></i>
+      </div>
+      <p class="kod border" id="resRadius">border-radius:0%</p>
+  </div>
+  </form>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+
+</html>
